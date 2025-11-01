@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onboarding 1 - Your Health App</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="Assets/js/tailwind_config.js"></script>
+    
+    <link rel="stylesheet" href="Assets/css/styles.css">
+<!-- 
+    <style>
+        .main-container {
+            min-height: 100vh;
+            max-width: 420px; 
+            margin: auto;
+            background-color: white;
+            position: relative;
+        }
+    </style> -->
+</head>
+<body class="flex justify-center">
+    <div class="main-container shadow-2xl">
+        
+        <div class="h-80 relative bg-gray-200 overflow-hidden" 
+             style="background-image: url('https://gy.1roofai.host/food.3.jpg'); background-size: cover; background-position: center;">
+            
+            <div class="absolute inset-x-0 bottom-0 h-1/4 bg-white rounded-t-3xl transform translate-y-px"></div>
+            
+            <div class="absolute bottom-4 left-0 right-0 px-8 transform flex justify-center z-10">
+                <div class="bottom-carousel-container flex space-x-3 overflow-x-scroll snap-x snap-mandatory cursor-grab">
+                    
+                    <div class="flex-shrink-0 w-16 h-16 bg-gray-300 rounded-xl shadow-lg snap-center" style="background-image: url('https://gy.1roofai.host/food2.jpg'); background-size: cover; background-position: center;"></div>
+                    
+                    <div class="flex-shrink-0 w-20 h-20 bg-gray-400 rounded-xl shadow-2xl snap-center" style="background-image: url('https://gy.1roofai.host/food.jpg'); background-size: cover; background-position: center;"></div>
+                    
+                    <div class="flex-shrink-0 w-16 h-16 bg-gray-300 rounded-xl shadow-lg snap-center" style="background-image: url('https://gy.1roofai.host/img/food8.jpeg'); background-size: cover; background-position: center;"></div>
+
+                   
+                    
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="p-8 pb-0 text-center relative min-h-[40vh]">
+            
+            <div class="flex justify-center space-x-2 mb-6">
+                <span class="w-6 h-2 rounded-full bg-gradient-to-r from-gradient-start to-gradient-end"></span>
+                <span class="w-2 h-2 rounded-full bg-gray-300"></span>
+                <span class="w-2 h-2 rounded-full bg-gray-300"></span>
+            </div>
+
+            <h1 class="text-4xl font-extrabold text-primary-dark mb-3">
+                <span class="text-app-purple">Your Health</span>, Your Way
+            </h1>
+            <p class="text-gray-600 mb-10 text-base">
+                Personalized plans, delicious meals, and effective workouts to fit your life. Start your journey today!
+            </p>
+            
+        </div>
+
+        <div class="absolute inset-x-0 bottom-0 p-8 pt-0">
+            <button onclick="window.location.href='onboarding2.html'" 
+                    class="w-full py-4 px-6 bg-gradient-to-r from-gradient-start to-gradient-end text-white font-semibold rounded-xl shadow-xl hover:opacity-90 transition-opacity focus:outline-none focus:ring-2 focus:ring-gradient-start focus:ring-offset-2">
+                Get Started
+            </button>
+        </div>
+        
+    </div>
+    <script src="Assets/js/javascript.js"></script>
+</body>
+</html>
